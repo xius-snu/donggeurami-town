@@ -173,7 +173,7 @@ li { margin-bottom: 6px; }
 }
 .cards {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 14px;
   margin: 34px 0 0;
 }
@@ -190,6 +190,10 @@ li { margin-bottom: 6px; }
 .card:hover { border-color: var(--link); }
 .card strong { display: block; font-size: 18px; margin-bottom: 2px; }
 .card span { color: var(--muted); font-size: 15px; line-height: 1.45; display: block; }
+.other { text-align: center; color: var(--muted); font-size: 15px; margin: 22px 0 0; }
+
+/* Korean breaks its lines between words, not inside them. */
+:lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }
 
 footer {
   border-top: 1px solid var(--line);
