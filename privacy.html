@@ -32,7 +32,7 @@
         <ul>
           <li>You play without giving us an email address, a phone number or your real name.</li>
           <li>The game has no ads, no analytics and no tracking. We do not sell or share your data.</li>
-          <li>Our server keeps only what an online game needs: your player name, your character, your progress, your rank in each game, your friends, messages waiting to be read, who has visited and rated the houses in the town, and the trades you make.</li>
+          <li>Our server keeps only what an online game needs: your player name, your character, your progress, your rank in each game, your friends, messages waiting to be read, who has visited and rated the houses in the town, the trades you make, and whom you have blocked or reported.</li>
           <li>If you allow notifications, Apple or Google delivers ours to your device, and nobody else is sent anything.</li>
           <li>You can delete your account, and everything kept with it, from inside the game at any time.</li>
         </ul>
@@ -66,6 +66,11 @@
         <p class="why">Why: so the friends features work.</p>
       </div>
       <div class="item">
+        <h3>Blocks and reports</h3>
+        <p>Whom you have blocked. When you report a player: who reported whom, the reason you chose, when, the name they had then, and any messages from them that were waiting in your inbox. And what was decided about a player who broke the rules: that a name was taken away and nobody may have it again, that they may send no more messages or drawings, or that they may not play online any more; for that last one, the one-way hash of their account key.</p>
+        <p class="why">Why: so that players can keep others away from them, and so that we can look into a report and keep the game safe.</p>
+      </div>
+      <div class="item">
         <h3>Visits and ratings</h3>
         <p>When you stand on the plot of another player’s land for a while, a visit to their house: whose house, whose visit and when. When you rate a house: the stars you gave, the words you chose and when, and a short fingerprint of the house as it stood, so that you are asked again only once it has changed; and the season in which rating that house last gave you coins, so that it gives them once a season. One rating per house is kept, your latest.</p>
         <p class="why">Why: so that players can see who has visited their house and how it was rated, and for the leaderboard of the best rated houses.</p>
@@ -95,23 +100,25 @@
       <ul>
         <li><strong>What you do in the game.</strong> Where your character is and what you do in the town and in a minigame are sent to the server and on to the players in the same place, so that you can play together. What you point at or draw on the page of a trade goes to the player you are trading with. None of this is saved afterwards.</li>
         <li><strong>Chat.</strong> Chat is a set of ready-made lines; nothing can be typed. A line goes to the players in the same town or game, and shows in a bubble over your character for those nearby. We do not save or log chat.</li>
-        <li><strong>The server’s log.</strong> The server writes a working log of events, such as a player name joining or leaving, how a game went, and which two players traded what. Now and then an internet address is in it, in a line about a connection that failed. We use it to keep the server running and to find faults. The oldest lines are overwritten as it fills up, which can take a year or more.</li>
+        <li><strong>The server’s log.</strong> The server writes a working log of events, such as a player name joining or leaving, how a game went, which two players traded what, and which account blocked or reported which. Now and then an internet address is in it, in a line about a connection that failed. We use it to keep the server running and to find faults. It is deleted after 90 days.</li>
         <li><strong>Your IP address.</strong> Like every online service, the server sees the internet address you connect from. It is used to carry the connection and to turn away floods of requests. It is not saved in your account.</li>
+        <li id="age"><strong>Your age range, only where a law asks for it.</strong> In some places (for now, parts of the United States) the law has the app store tell a game how old its player is, as a range such as “under 13”. Only there, and only if you or your parent agree to it, Google Play or the App Store gives that range to the app on your device. The app does one thing with it: a player under 13 neither writes nor gets messages, does not draw in a trade, and gets no notifications. The range is not saved, and it is not sent to us: all our server is told, and keeps with the account until the app says otherwise, is that it neither writes nor gets messages. We use it for nothing else and give it to nobody.</li>
       </ul>
       <p>The app also keeps a few small files on your own device: your account key, your name and character, and your game for playing offline. On an iPhone or iPad it keeps a log of its last launch in its own folder, which stays on your device unless you choose to send it to us. All of these are removed when you delete the app.</p>
 
       <h2 id="not">4. What we do not collect</h2>
       <ul>
-        <li>Your real name, email address, phone number or age. The game never asks.</li>
+        <li>Your real name, email address or phone number. The game never asks.</li>
+        <li>Your age. The game does not ask you, and where <a href="#age">a law has the app store tell the app</a>, it is not saved.</li>
         <li>Your location, contacts, photos, camera or microphone.</li>
         <li>Advertising IDs or hardware IDs.</li>
         <li>Payment details. Nothing in the game is sold for real money.</li>
       </ul>
-      <p>The app asks for internet access and, so that it can tell you of visits, ratings, trade requests, friend requests, friend requests of yours that were accepted and messages from your friends while it is closed, permission to show notifications, which you can refuse or turn off at any time without losing anything else. It contains no advertising or analytics code from other companies. On Android it contains Google’s Firebase Cloud Messaging, which delivers notifications: it gives your device its notification token and may tell Google whether a notification arrived, under Google’s own privacy policy.</p>
+      <p>The app asks for internet access and, so that it can tell you of visits, ratings, trade requests, friend requests, friend requests of yours that were accepted and messages from your friends while it is closed, permission to show notifications, which you can refuse or turn off at any time without losing anything else. It contains no advertising or analytics code from other companies. On Android it contains Google’s Firebase Cloud Messaging, which delivers notifications: it gives your device its notification token and may tell Google whether a notification arrived, under Google’s own privacy policy. It also contains Google’s Play Age Signals, which asks Google Play for the <a href="#age">age range</a> and does nothing else.</p>
 
       <h2 id="use">5. How we use it</h2>
-      <p>Only to run the game: to save and load your account, to show your name, character and plot to other players, to deliver friend requests and messages, to count visits and ratings and show the leaderboard, to carry out trades, to send the notifications you allowed, to keep the game fair, and to find and fix faults. We do not use it for advertising, we do not build profiles of players, and we never sell it.</p>
-      <p>The law in many places asks for the ground on which data is used. Ours is that we cannot give you the game you ask for without it, and for the server’s log, the backups and keeping out cheats and attacks, that the game has to be kept running and fair. The notification token is kept only if you allow notifications.</p>
+      <p>Only to run the game: to save and load your account, to show your name, character and plot to other players, to deliver friend requests and messages, to count visits and ratings and show the leaderboard, to carry out trades, to send the notifications you allowed, to look into reports, to keep the game fair and safe, and to find and fix faults. We do not use it for advertising, we do not build profiles of players, and we never sell it.</p>
+      <p>The law in many places asks for the ground on which data is used. Ours is that we cannot give you the game you ask for without it, and for the server’s log, the backups, reports and keeping out cheats and attacks, that the game has to be kept running, fair and safe. The notification token is kept only if you allow notifications.</p>
 
       <h2 id="seen">6. What other players can see</h2>
       <ul>
@@ -121,6 +128,7 @@
         <li>Whatever you say in chat, which goes to everyone in the same town or game. A message is seen only by the friend you send it to.</li>
         <li>Your friends can also see whether you are looking for a game or in one.</li>
         <li>In a trade, the player you are trading with sees what you put on the table, and what you point at and draw there.</li>
+        <li>Nobody is told that you have blocked them or reported them.</li>
         <li>When you visit someone’s house, they are told your player name. A rating you give a house is shown, with your name and tag, its stars and its words, to the player whose house it is and to anyone who looks at that house in the game.</li>
         <li>Your house’s details: what the things on your plot are worth in the game’s coins, how many there are, how many visits and ratings it has had, its average rating, and its popularity, worked out from its ratings. If it is among the most popular, your name and tag are on the leaderboard everyone can see.</li>
         <li>Your rank in a game: if you are among the best hundred of those who have played it this season, your player name and tag, your skill rating and how many games of it you have played are on that game’s leaderboard everyone can see; and so are the best hundred of each past season, as it ended.</li>
@@ -138,16 +146,21 @@
         <li><strong>Messages:</strong> until the person they were for has read and closed them.</li>
         <li><strong>Visits and ratings:</strong> until the account of either player is deleted. A rating you give a house again replaces the one before.</li>
         <li><strong>Trades:</strong> until the account of either player is deleted.</li>
+        <li><strong>Blocks:</strong> until you unblock them, or the account of either player is deleted.</li>
+        <li><strong>Reports:</strong> for one year, or until the account of the player who was reported is deleted. If you delete yours, a report you made stays for the rest of its year without saying who made it.</li>
+        <li><strong>What was decided about a player:</strong> until their account is deleted. A name that was taken away, and the hash that keeps a device out, stay after that, or they would keep nobody out.</li>
         <li><strong>Ranks:</strong> until you delete your account. Each new season, every four weeks, starts your rating partly back toward where everyone begins, and keeps what each season gave you.</li>
         <li><strong>Your notification token:</strong> until you delete your account, until another account plays on the same device, or until Apple or Google tells us it is no longer valid.</li>
-        <li><strong>Backups:</strong> the database is copied every night, and before each update of the server, so that nobody’s game is lost if something breaks. A nightly copy is deleted after two weeks. A copy made before an update stays until we delete it by hand, and the hosting company may keep its own copies of the whole machine until newer ones replace them, so a deleted account can still be in an older copy for a while. We use these copies for nothing but putting the game right. If you want to be sure that you are gone from them too, write to us.</li>
+        <li><strong>Backups:</strong> the database is copied every night, and before each update of the server, so that nobody’s game is lost if something breaks. A nightly copy is deleted after two weeks, and a copy made before an update after 30 days. The hosting company may keep its own copies of the whole machine until newer ones replace them. So a deleted account can still be in an older copy for a while. We use these copies for nothing but putting the game right.</li>
+        <li><strong>The server’s log:</strong> 90 days.</li>
       </ul>
 
       <h2 id="choices">9. Deleting your account, and your other choices</h2>
-      <p><strong>Delete your account in the game:</strong> press the gear at the top left, open <em>Accounts</em>, press <em>Delete account</em>, then <em>Delete</em>. Your device has to be online. This removes your profile, your progress, your coin history, your friends and requests, every message to or from you, your visits and ratings, your trades, your ranks, and your notification token, straight away, and the app starts again as a new player.</p>
+      <p><strong>Delete your account in the game:</strong> press the gear at the top left, open <em>Accounts</em>, press <em>Delete account</em>, then <em>Delete</em>. Your device has to be online. This removes your profile, your progress, your coin history, your friends and requests, every message to or from you, your visits and ratings, your trades, your ranks, whom you have blocked, the reports about you, and your notification token, straight away, and the app starts again as a new player.</p>
       <p><strong>If you cannot open the game</strong> (for example, you have already removed it), write to us with your player name and tag and we will delete the account for you. The steps are on the <a href="support.html#delete-account">support page</a>.</p>
       <p><strong>Change your name</strong> at any time: press your name at the top left, then your name on your profile.</p>
       <p><strong>Turn notifications off</strong> at any time in your device’s settings for the app.</p>
+      <p><strong>Block or report a player</strong> at any time: open their profile and press <em>Report</em>. Everyone you have blocked is listed in the settings, under <em>Accounts</em>, where you can unblock them.</p>
       <p><strong>Play offline.</strong> With no internet connection the game still plays, alone, and nothing is sent. Games played offline are not ranked.</p>
       <p>You may also ask us what is kept about your account, ask for a copy of it, or ask us to correct it, by writing to <a href="mailto:xiusprimary@gmail.com">xiusprimary@gmail.com</a>. Please include your player name and tag. We answer within 10 days.</p>
       <p>The law where you live may give you more rights over your data, or an authority you can complain to. Write to us, tell us what you need, and we will do what that law asks of us.</p>
@@ -156,7 +169,8 @@
       <p>The connection between the app and the server is encrypted. The server keeps only a hash of your account key, so a copy of the database would not let anyone into an account. The database cannot be reached from the internet, and only the developer can get into the server. No online service can promise perfect security; if you think something is wrong, please tell us.</p>
 
       <h2 id="children">11. Children</h2>
-      <p>The game is made for a general audience and is not aimed at children under 13. It does not ask for your age, and it works without a real name or any contact details. It has no ads and nothing to buy with real money. Players can talk to each other with ready-made lines in chat and with messages they type to their friends, and can point and draw for each other in a trade, so please take care not to share personal information in your name, in messages or in a trade.</p>
+      <p>The game is made for a general audience and is not aimed at children under 13. It does not ask for your age, and it works without a real name or any contact details. It has no ads and nothing to buy with real money. Players can talk to each other with ready-made lines in chat and with messages they type to their friends, and can point and draw for each other in a trade, so please take care not to share personal information in your name, in messages or in a trade. Any player can be blocked and reported from inside the game.</p>
+      <p>Where the law has the app store tell the app that a player is under 13, that player neither writes nor gets messages, does not draw in a trade, and gets no notifications. Everything else in the game is theirs to play.</p>
       <p>If you are under 13 (under 14 in South Korea), or under the age at which you can agree to this yourself where you live, ask a parent or guardian before you play online. Parents and guardians: you can delete your child’s account in the game, or write to us to see what is kept about your child, or to have it corrected or deleted, and we will do it. If you tell us that a child has put personal information in the game that should not be there, we remove it.</p>
 
       <h2 id="site">12. This website</h2>
